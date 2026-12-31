@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -49,7 +49,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -952,10 +952,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#400-unreleased" class="md-nav__link">
+  <a href="#400" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.0.0 (unreleased)
+        4.0.0
       
     </span>
   </a>
@@ -1125,10 +1125,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#400-unreleased" class="md-nav__link">
+  <a href="#400" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.0.0 (unreleased)
+        4.0.0
       
     </span>
   </a>
@@ -1235,12 +1235,11 @@
 
 <h2 id="todo-list">ToDo List<a class="headerlink" href="#todo-list" title="Permanent link">#</a></h2>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Release <code>4.0.0</code>: bump <code>version</code> in <code>package.json</code> (still <code>3.0.0</code>) before tagging, the publish workflow requires the tag to match it</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Release <code>4.0.0</code>: replace <code>REPLACED_AT_THE_4.0.0_RELEASE</code> in <code>docs/start/loading.md</code> with the hash of the published <code>dist/dynamic-forms.umd.js</code> (command in that page); at every later release, update the version and hash of that snippet</li>
 </ul>
 <h2 id="changelog">Changelog<a class="headerlink" href="#changelog" title="Permanent link">#</a></h2>
 <p>Dynamic-forms follows the <a href="https://semver.org">semver</a> standard.</p>
-<h4 id="400-unreleased">4.0.0 (unreleased)<a class="headerlink" href="#400-unreleased" title="Permanent link">#</a></h4>
+<h4 id="400">4.0.0<a class="headerlink" href="#400" title="Permanent link">#</a></h4>
 <ul>
 <li><strong>Breaking:</strong> <code>form.notify()</code> rejects when a select's remote call fails, instead of logging the error and resolving. <code>form.ready()</code> rejects too when an initialisation remote call fails (<a href="https://github.com/simomosi/dynamic-forms/issues/27">#27</a>). Changes triggered by the user still log the error to the console</li>
 <li><code>form.ready()</code> rejects when initialisation fails (e.g. <code>beforeInit</code> throws), instead of never settling (<a href="https://github.com/simomosi/dynamic-forms/issues/28">#28</a>)</li>
