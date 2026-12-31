@@ -1,12 +1,11 @@
 ## ToDo List
 
-- [ ] Release `4.0.0`: bump `version` in `package.json` (still `3.0.0`) before tagging, the publish workflow requires the tag to match it
 - [ ] Release `4.0.0`: replace `REPLACED_AT_THE_4.0.0_RELEASE` in `docs/start/loading.md` with the hash of the published `dist/dynamic-forms.umd.js` (command in that page); at every later release, update the version and hash of that snippet
 
 ## Changelog
 Dynamic-forms follows the [semver](https://semver.org) standard.
 
-#### 4.0.0 (unreleased)
+#### 4.0.0
 
 - **Breaking:** `form.notify()` rejects when a select's remote call fails, instead of logging the error and resolving. `form.ready()` rejects too when an initialisation remote call fails ([#27](https://github.com/simomosi/dynamic-forms/issues/27)). Changes triggered by the user still log the error to the console
 - `form.ready()` rejects when initialisation fails (e.g. `beforeInit` throws), instead of never settling ([#28](https://github.com/simomosi/dynamic-forms/issues/28))
