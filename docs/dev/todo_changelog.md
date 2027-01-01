@@ -1,6 +1,6 @@
 ## ToDo List
 
-- [ ] Release `4.0.0`: replace `REPLACED_AT_THE_4.0.0_RELEASE` in `docs/start/loading.md` with the hash of the published `dist/dynamic-forms.umd.js` (command in that page); at every later release, update the version and hash of that snippet
+- [ ] After every release: update the version and the hash in the Subresource Integrity snippet of `docs/start/loading.md`, with the hash of the published `dist/dynamic-forms.umd.js` (command in that page)
 
 ## Changelog
 Dynamic-forms follows the [semver](https://semver.org) standard.

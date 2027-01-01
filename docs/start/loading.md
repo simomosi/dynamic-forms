@@ -41,7 +41,7 @@ With [Subresource Integrity](https://developer.mozilla.org/en-US/docs/Web/Securi
 ```html
 <script
     src="https://cdn.jsdelivr.net/npm/@simomosi/dynamic-forms@4.0.0/dist/dynamic-forms.umd.js"
-    integrity="sha384-REPLACED_AT_THE_4.0.0_RELEASE"
+    integrity="sha384-7Jz7F+rgYpdUq4dBK0cxC/A6Diza5L7Wqbblvr1hCA699cvjbV673rXl8aT9wOKE"
     crossorigin="anonymous"></script>
 ```
 

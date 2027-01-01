@@ -11,7 +11,7 @@ Documentation: ${packagejson.homepage}
 const common: UserConfig = {
   entry: { index: 'src/index.ts' },
   platform: 'browser',
-  // The supported browsers: Baseline widely available at 4.0.0 (Chrome/Edge 111, Firefox 114, Safari 16.4)
+  // The supported browsers: tsdown's own fixed list for this name (Chrome/Edge 111, Firefox 114, Safari 16.4)
   target: 'baseline-widely-available',
   sourcemap: true,
   tsconfig: 'tsconfig.build.json',
