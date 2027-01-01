@@ -22,4 +22,4 @@ Nothing to install: load the library in the page from a CDN, or download its fil
 
 ## Supported browsers
 
-Chrome and Edge 111+, Firefox 114+ and Safari 16.4+ (iOS 16.4+): the browsers "Baseline widely available" at the 4.0.0 release. No polyfills are needed.
+Chrome and Edge 111+, Firefox 114+ and Safari 16.4+ (iOS 16.4+). No polyfills are needed.
